@@ -1,0 +1,32 @@
+/* Background */
+body {
+    font-family: Arial;
+    background: #f3f6ff;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298) !important;
+    color: white !important;
+    text-align: center;
+}
+
+/* Card design */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Button spacing */
+.ui-btn {
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+/* Headings */
+.card h2, .card h3 {
+    color: #1e3c72;
+}
